@@ -1,0 +1,9 @@
+oradata/
+.env
+ords_secrets/
+ords_config/
+apex/
+apex-latest.zip
+.DS_Store
+**/.DS_Store
+*.log
